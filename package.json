@@ -1,0 +1,13 @@
+{
+  "name": "stone-books",
+  "version": "1.0.0",
+  "description": "Small app: a Node backend endpoint that calls the public Open Library API and a page that shows the result.",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
