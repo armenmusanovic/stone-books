@@ -41,10 +41,11 @@ the API call (with a fake `fetch`, so no network is used) and the endpoint itsel
 
 - GitHub Actions (`.github/workflows/ci.yml`) runs `npm test` on every push to `main`.
 - The hosting platform deploys only after CI passes (Railway: *Wait for CI*, Render: *After CI Checks Pass*).
-- **A red run that was not deployed:** https://github.com/armenmusanovic/stone-books/actions/runs/RUN_ID_HERE
+- **A red run that was not deployed:** https://github.com/armenmusanovic/stone-books/actions/runs/52985286924
 
 ## Secrets
 
 There are no secrets in this repository. Open Library needs no API key. If a key is ever needed,
 it goes into the environment variables of the hosting platform, never into the code.
+
 

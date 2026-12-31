@@ -1,4 +1,4 @@
-'use strict';
+﻿'use strict';
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -9,7 +9,7 @@ test('buildSearchUrl encodes the query and sets the limit', () => {
   const url = new URL(buildSearchUrl('dry stone walls', 5));
   assert.equal(url.hostname, 'openlibrary.org');
   assert.equal(url.searchParams.get('q'), 'dry stone walls');
-  assert.equal(url.searchParams.get('limit'), '6');
+  assert.equal(url.searchParams.get('limit'), '5');
 });
 
 test('buildSearchUrl falls back to the default query and clamps the limit', () => {
@@ -76,3 +76,4 @@ test('GET /api/books returns JSON from our backend, and 502 when upstream fails'
     await new Promise((resolve) => failingServer.close(resolve));
   }
 });
+
