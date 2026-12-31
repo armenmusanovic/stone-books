@@ -1,4 +1,4 @@
-# Stone Books
+﻿# Stone Books
 
 ![CI](https://github.com/armenmusanovic/stone-books/actions/workflows/ci.yml/badge.svg)
 
@@ -6,7 +6,7 @@ A small web app. The Node backend has an endpoint `GET /api/books` that calls th
 [Open Library](https://openlibrary.org/developers/api) search API, cleans the answer and returns JSON.
 The page (`public/index.html`) calls our endpoint and shows the books. It does not show weather.
 
-- **Live app:** https://YOUR-APP-URL-HERE
+- **Live app:** https://stone-books-production.up.railway.app
 - **Repository:** https://github.com/armenmusanovic/stone-books
 
 ## Endpoints
@@ -47,3 +47,4 @@ the API call (with a fake `fetch`, so no network is used) and the endpoint itsel
 
 There are no secrets in this repository. Open Library needs no API key. If a key is ever needed,
 it goes into the environment variables of the hosting platform, never into the code.
+
